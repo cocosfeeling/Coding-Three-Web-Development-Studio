@@ -1,0 +1,144 @@
+This file is the edits on WEEK_01 and the accessiblity edits.
+For my second iteration of Coco's Corner, I explored how accessibility could be incorporated into my original visual poem while maintaining its aesthetic. I retained the burgundy background and rose-shaped typography but introduced a separate readable version of the poem to improve legibility.
+I increased the font size, adjusted the line spacing and improved the colour contrast. I also introduced semantic HTML elements such as section, h1, h2 and p to create a clearer content structure. Additionally, I included a photograph of Raye with alternative text to make the image accessible to screen reader users.
+Through this task, I learnt how small changes to HTML and CSS can improve the accessibility of a website while preserving its creative identity.
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Coco's Corner | The Rose</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+        body {
+            background-color: #4A0010;
+            color: white;
+            text-align: center;
+            font-family: Georgia, serif;
+            line-height: 1.6;
+            margin: 20px;
+        }
+
+        h1 {
+            font-family: 'Pacifico', Georgia, serif;
+            font-size: 3.5rem;
+            font-weight: normal;
+        }
+
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+        }
+
+        pre {
+            font-family: "Courier New", monospace;
+            color: #FFACD2;
+            font-size: 1.5rem;
+            line-height: 1;
+            text-align: left;
+            max-width: 100%;
+            overflow: auto;
+        }
+
+        span {
+            color: #91E891;
+        }
+
+        section {
+            width: 100%;
+            max-width: 420px;
+        }
+
+        h2 {
+            color: #FFACD2;
+            font-size: 2rem;
+            margin: 0;
+        }
+
+        p {
+            font-size: 1.625rem;
+            margin-top: 8px;
+        }
+
+        figure {
+            margin: 0;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        figcaption {
+            font-family: Arial, sans-serif;
+            font-size: 1rem;
+        }
+
+        a {
+            color: #FFACD2;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Coco's Corner</h1>
+
+    <main>
+
+        <pre role="img" aria-label="The lyrics are assembled into a rose with a stem.">
+       The
+  cold   never
+lasts my darling,
+ it just teaches
+    the heart
+        <span>h
+        o
+        w ❧
+        t
+        o
+      ☙ b
+        u
+        r
+        n
+        .</span></pre>
+
+        <section>
+
+            <h2>The Rose</h2>
+
+            <p>
+                The cold never lasts, my darling,<br>
+                it just teaches the heart<br>
+                how to burn.
+            </p>
+
+            <figure>
+
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Raye_Glastonbury_2025_-_277.jpg/960px-Raye_Glastonbury_2025_-_277.jpg"
+                     alt="The singer Raye is singing into a microphone with her arm stretched out a band behind her.">
+
+            </figure>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
