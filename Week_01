@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coco's Corner</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+    </style>
+
+    <style>
+        @font-face {
+            font-family: Rose;
+            src: local("Courier New");
+        }
+
+        body {
+            font-family: 'Oswald', sans-serif;
+            background-color: #4A0010;
+            text-align: center;
+        }
+        h1 {
+             font-family: 'Pacifico', cursive;
+            color: white;
+            font-size: 60px;
+        }
+
+        pre {
+            font-family: Rose, monospace;
+            color: rgb(237, 149, 194);
+            font-size: 24px;
+            display: inline-block;
+            text-align: left;
+            line-height: 1;
+        }
+
+        span {
+            color: rgb(118, 226, 118);
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Coco's Corner</h1>
+
+    <pre>
+       The
+  cold   never
+lasts my darling,
+ it just teaches
+    the heart
+        <span>h
+        o
+        w ❧
+        t
+        o
+      ☙ b
+        u
+        r
+        n
+        .</span>
+    </pre>
+</body>
+</html>
